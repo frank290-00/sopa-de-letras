@@ -1,0 +1,7 @@
+[package]
+name = "sopa_comun"
+version = "1.0.0"
+edition = "2021"
+description = "Protocolo UDP, tablero y red del cliente compartidos por el servidor y el cliente"
+
+[dependencies]

@@ -1,0 +1,11 @@
+[package]
+name = "cliente"
+version = "1.0.0"
+edition = "2021"
+description = "Cliente gráfico de la Sopa de letras (egui renderizado con wgpu en la GPU)"
+
+[dependencies]
+sopa_comun = { path = "../sopa_comun" }
+# eframe = egui + ventana nativa. La característica "wgpu" dibuja con la GPU
+# (Direct3D 12 / Vulkan en Windows, Metal en macOS).
+eframe = { version = "0.31", features = ["wgpu"] }

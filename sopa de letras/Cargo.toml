@@ -1,0 +1,6 @@
+[workspace]
+resolver = "2"
+members = ["sopa_comun", "servidor", "cliente"]
+
+[profile.release]
+opt-level = 3

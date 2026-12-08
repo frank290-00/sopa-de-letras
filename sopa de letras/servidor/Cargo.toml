@@ -1,0 +1,16 @@
+[package]
+name = "servidor"
+version = "1.0.0"
+edition = "2021"
+description = "Servidor UDP de la Sopa de letras: un hilo por partida"
+
+[lib]
+name = "servidor"
+path = "src/lib.rs"
+
+[[bin]]
+name = "servidor"
+path = "src/main.rs"
+
+[dependencies]
+sopa_comun = { path = "../sopa_comun" }
